@@ -29,7 +29,3 @@ A stage is a unit of work that performs a transformation. You can build a stage 
 
 * `NewStageFunction`: For simple, single-value transformations (e.g., scaling, normalization).
 * `StageTransformFunction`: For complex transformations that may need full control over input/output channels (e.g., aggregation).
-
-## 🧾 License
-
-Licensed under the [[MIT License](https://github.com/hkashwinkashyap/fastgoline/LICENSE)](../LICENSE).
