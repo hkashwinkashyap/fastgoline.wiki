@@ -24,7 +24,3 @@ go get github.com/hkashwinkashyap/fastgoline
 Check out the `main.go` example to see how to define and run multiple pipelines concurrently.
 
 **Note:** Environment variables can be set on your system and will be automatically loaded when calling `fgl_config.InitialiseConfig()`.
-
-## 📄 License
-
-This project is licensed under the [MIT License](./LICENSE).
