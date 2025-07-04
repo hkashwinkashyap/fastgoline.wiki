@@ -1,31 +1,30 @@
-# fastgoline – High-Performance Go Data Pipelines
+# fastgoline
 
-**FastGoLine** is a high-performance, type-safe, goroutine-optimized pipeline library written in Go. It allows you to compose reusable stages to process data streams in a safe and scalable way, and also run multiple pipelines in parallel.
+**FastGoLine** is a high-performance data pipeline processing library built in Go.
 
 ## ✨ Features
 
-* ✅ **Generic Type Support** – Use Go generics to create type-safe pipelines.
-* 🔁 **Stage Reusability** – Build once, reuse everywhere. Stages are composable and shareable.
-* ⛓️ **Pipeline Composition** – Chain multiple stages to perform transformations.
-* 🔒 **Deadlock-Safe** – Designed to prevent common goroutine and channel pitfalls.
-* 🚀 **Multi-Pipeline Execution** – Run multiple pipelines concurrently with isolated or shared logic.
-* 🆔 **UUID-based Identification** – Each pipeline and stage has a unique UUID for traceability.
+* **Generic Type Support** – Works seamlessly with any data type using Go generics.
+* **Concurrent Stage Execution** – Each pipeline stage runs independently in its own goroutine for maximum throughput.
+* **Stage Reusability** – Easily reuse transformation logic across different pipelines.
+* **Pipeline Composition** – Chain multiple stages to flexibly transform input to output.
+* **Deadlock-Safe** – Engineered to avoid blocking and goroutine leaks for reliable long-running use.
+* **Multi-Pipeline Execution** – Run multiple pipelines in parallel, sharing or isolating stages as needed.
+* **UUID-based Identification** – Unique IDs assigned to every pipeline and stage for effortless tracing and debugging.
+* **Stress Tested** – Proven stable and performant under heavy load scenarios.
 
 ## 📦 Installation
-
-To install the library:
 
 ```bash
 go get github.com/hkashwinkashyap/fastgoline
 ```
 
-### Pipeline
+## 🚀 Usage
 
-A pipeline is a sequence of connected stages that transform input data to output data concurrently.
+Check out the `main.go` example to see how to define and run multiple pipelines concurrently.
 
-### Stage
+**Note:** Environment variables can be set on your system and will be automatically loaded when calling `fgl_config.InitialiseConfig()`.
 
-A stage is a unit of work that performs a transformation. You can build a stage using:
+## 📄 License
 
-* `NewStageFunction`: For simple, single-value transformations (e.g., scaling, normalization).
-* `StageTransformFunction`: For complex transformations that may need full control over input/output channels (e.g., aggregation).
+This project is licensed under the [MIT License](./LICENSE).
