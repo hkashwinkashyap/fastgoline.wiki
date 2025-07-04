@@ -1,180 +1,4 @@
-Stress Test - 200,000 inputs for each pipeline
-```
-FastGoLine Test Log: max_workers=16, CPUs=8, pipelines=8
-Starting stress test at 2025-07-04T20:22:38Z
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 67 MiB, Sys = 17 MiB, NumGC = 34, Goroutines = 161, Counter = 10000, Pipeline = 1 took 79ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 68 MiB, Sys = 17 MiB, NumGC = 35, Goroutines = 162, Counter = 10000, Pipeline = 6 took 80ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 69 MiB, Sys = 17 MiB, NumGC = 36, Goroutines = 163, Counter = 10000, Pipeline = 2 took 81ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 71 MiB, Sys = 17 MiB, NumGC = 36, Goroutines = 159, Counter = 10000, Pipeline = 4 took 83ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 71 MiB, Sys = 17 MiB, NumGC = 37, Goroutines = 156, Counter = 10000, Pipeline = 8 took 83ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 72 MiB, Sys = 17 MiB, NumGC = 37, Goroutines = 159, Counter = 10000, Pipeline = 7 took 84ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 79 MiB, Sys = 17 MiB, NumGC = 40, Goroutines = 162, Counter = 10000, Pipeline = 3 took 91ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 100 MiB, Sys = 17 MiB, NumGC = 53, Goroutines = 143, Counter = 10000, Pipeline = 5 took 115ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 134 MiB, Sys = 17 MiB, NumGC = 70, Goroutines = 158, Counter = 20000, Pipeline = 1 took 148ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 141 MiB, Sys = 17 MiB, NumGC = 74, Goroutines = 159, Counter = 20000, Pipeline = 6 took 154ms
-Memory Stats: Alloc = 1 MiB, TotalAlloc = 143 MiB, Sys = 17 MiB, NumGC = 76, Goroutines = 153, Counter = 20000, Pipeline = 7 took 157ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 143 MiB, Sys = 17 MiB, NumGC = 76, Goroutines = 154, Counter = 20000, Pipeline = 2 took 157ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 147 MiB, Sys = 17 MiB, NumGC = 78, Goroutines = 145, Counter = 20000, Pipeline = 8 took 161ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 150 MiB, Sys = 17 MiB, NumGC = 79, Goroutines = 161, Counter = 20000, Pipeline = 4 took 164ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 159 MiB, Sys = 17 MiB, NumGC = 85, Goroutines = 160, Counter = 20000, Pipeline = 3 took 174ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 168 MiB, Sys = 17 MiB, NumGC = 90, Goroutines = 158, Counter = 20000, Pipeline = 5 took 182ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 207 MiB, Sys = 17 MiB, NumGC = 111, Goroutines = 139, Counter = 30000, Pipeline = 6 took 221ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 207 MiB, Sys = 17 MiB, NumGC = 111, Goroutines = 138, Counter = 30000, Pipeline = 2 took 221ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 212 MiB, Sys = 17 MiB, NumGC = 114, Goroutines = 149, Counter = 30000, Pipeline = 1 took 226ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 212 MiB, Sys = 17 MiB, NumGC = 114, Goroutines = 155, Counter = 30000, Pipeline = 4 took 226ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 230 MiB, Sys = 17 MiB, NumGC = 124, Goroutines = 159, Counter = 30000, Pipeline = 3 took 244ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 231 MiB, Sys = 17 MiB, NumGC = 125, Goroutines = 155, Counter = 30000, Pipeline = 5 took 245ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 233 MiB, Sys = 17 MiB, NumGC = 126, Goroutines = 161, Counter = 30000, Pipeline = 7 took 247ms
-Memory Stats: Alloc = 1 MiB, TotalAlloc = 237 MiB, Sys = 17 MiB, NumGC = 128, Goroutines = 160, Counter = 30000, Pipeline = 8 took 251ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 274 MiB, Sys = 17 MiB, NumGC = 148, Goroutines = 161, Counter = 40000, Pipeline = 1 took 288ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 280 MiB, Sys = 17 MiB, NumGC = 152, Goroutines = 165, Counter = 40000, Pipeline = 2 took 294ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 280 MiB, Sys = 17 MiB, NumGC = 152, Goroutines = 161, Counter = 40000, Pipeline = 4 took 294ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 290 MiB, Sys = 17 MiB, NumGC = 158, Goroutines = 152, Counter = 40000, Pipeline = 5 took 305ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 298 MiB, Sys = 17 MiB, NumGC = 163, Goroutines = 143, Counter = 40000, Pipeline = 7 took 313ms
-Memory Stats: Alloc = 1 MiB, TotalAlloc = 305 MiB, Sys = 17 MiB, NumGC = 167, Goroutines = 154, Counter = 40000, Pipeline = 6 took 320ms
-Memory Stats: Alloc = 5 MiB, TotalAlloc = 316 MiB, Sys = 17 MiB, NumGC = 171, Goroutines = 152, Counter = 40000, Pipeline = 8 took 331ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 316 MiB, Sys = 17 MiB, NumGC = 172, Goroutines = 162, Counter = 40000, Pipeline = 3 took 332ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 338 MiB, Sys = 17 MiB, NumGC = 184, Goroutines = 162, Counter = 50000, Pipeline = 1 took 353ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 353 MiB, Sys = 17 MiB, NumGC = 192, Goroutines = 161, Counter = 50000, Pipeline = 4 took 368ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 362 MiB, Sys = 17 MiB, NumGC = 197, Goroutines = 142, Counter = 50000, Pipeline = 5 took 377ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 365 MiB, Sys = 17 MiB, NumGC = 199, Goroutines = 148, Counter = 50000, Pipeline = 2 took 381ms
-Memory Stats: Alloc = 1 MiB, TotalAlloc = 368 MiB, Sys = 17 MiB, NumGC = 200, Goroutines = 140, Counter = 50000, Pipeline = 7 took 382ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 374 MiB, Sys = 17 MiB, NumGC = 203, Goroutines = 149, Counter = 50000, Pipeline = 6 took 389ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 381 MiB, Sys = 17 MiB, NumGC = 207, Goroutines = 152, Counter = 50000, Pipeline = 3 took 396ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 392 MiB, Sys = 17 MiB, NumGC = 213, Goroutines = 147, Counter = 50000, Pipeline = 8 took 407ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 404 MiB, Sys = 17 MiB, NumGC = 219, Goroutines = 161, Counter = 60000, Pipeline = 1 took 419ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 431 MiB, Sys = 17 MiB, NumGC = 236, Goroutines = 158, Counter = 60000, Pipeline = 4 took 447ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 436 MiB, Sys = 17 MiB, NumGC = 238, Goroutines = 155, Counter = 60000, Pipeline = 5 took 451ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 439 MiB, Sys = 17 MiB, NumGC = 240, Goroutines = 146, Counter = 60000, Pipeline = 2 took 454ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 446 MiB, Sys = 17 MiB, NumGC = 244, Goroutines = 146, Counter = 60000, Pipeline = 7 took 462ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 454 MiB, Sys = 17 MiB, NumGC = 249, Goroutines = 161, Counter = 60000, Pipeline = 3 took 470ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 460 MiB, Sys = 17 MiB, NumGC = 252, Goroutines = 163, Counter = 60000, Pipeline = 6 took 475ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 466 MiB, Sys = 17 MiB, NumGC = 255, Goroutines = 157, Counter = 60000, Pipeline = 8 took 481ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 472 MiB, Sys = 17 MiB, NumGC = 258, Goroutines = 163, Counter = 70000, Pipeline = 1 took 487ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 502 MiB, Sys = 17 MiB, NumGC = 274, Goroutines = 147, Counter = 70000, Pipeline = 5 took 516ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 513 MiB, Sys = 17 MiB, NumGC = 280, Goroutines = 162, Counter = 70000, Pipeline = 2 took 528ms
-Memory Stats: Alloc = 4 MiB, TotalAlloc = 514 MiB, Sys = 17 MiB, NumGC = 280, Goroutines = 149, Counter = 70000, Pipeline = 4 took 529ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 519 MiB, Sys = 17 MiB, NumGC = 284, Goroutines = 150, Counter = 70000, Pipeline = 3 took 534ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 524 MiB, Sys = 17 MiB, NumGC = 286, Goroutines = 160, Counter = 70000, Pipeline = 7 took 538ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 536 MiB, Sys = 17 MiB, NumGC = 292, Goroutines = 158, Counter = 70000, Pipeline = 8 took 551ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 538 MiB, Sys = 17 MiB, NumGC = 293, Goroutines = 162, Counter = 70000, Pipeline = 6 took 553ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 544 MiB, Sys = 17 MiB, NumGC = 297, Goroutines = 154, Counter = 80000, Pipeline = 1 took 559ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 573 MiB, Sys = 17 MiB, NumGC = 312, Goroutines = 151, Counter = 80000, Pipeline = 5 took 588ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 583 MiB, Sys = 17 MiB, NumGC = 318, Goroutines = 159, Counter = 80000, Pipeline = 2 took 599ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 596 MiB, Sys = 17 MiB, NumGC = 326, Goroutines = 151, Counter = 80000, Pipeline = 4 took 615ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 598 MiB, Sys = 17 MiB, NumGC = 327, Goroutines = 158, Counter = 80000, Pipeline = 8 took 616ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 599 MiB, Sys = 17 MiB, NumGC = 327, Goroutines = 154, Counter = 80000, Pipeline = 3 took 618ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 608 MiB, Sys = 17 MiB, NumGC = 332, Goroutines = 152, Counter = 80000, Pipeline = 7 took 624ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 608 MiB, Sys = 17 MiB, NumGC = 332, Goroutines = 159, Counter = 90000, Pipeline = 1 took 627ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 610 MiB, Sys = 17 MiB, NumGC = 333, Goroutines = 160, Counter = 80000, Pipeline = 6 took 629ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 645 MiB, Sys = 17 MiB, NumGC = 350, Goroutines = 161, Counter = 90000, Pipeline = 5 took 663ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 649 MiB, Sys = 17 MiB, NumGC = 353, Goroutines = 163, Counter = 90000, Pipeline = 2 took 667ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 661 MiB, Sys = 17 MiB, NumGC = 359, Goroutines = 165, Counter = 90000, Pipeline = 3 took 679ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 665 MiB, Sys = 17 MiB, NumGC = 361, Goroutines = 161, Counter = 90000, Pipeline = 8 took 683ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 671 MiB, Sys = 17 MiB, NumGC = 365, Goroutines = 162, Counter = 90000, Pipeline = 4 took 689ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 684 MiB, Sys = 17 MiB, NumGC = 372, Goroutines = 161, Counter = 100000, Pipeline = 1 took 702ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 688 MiB, Sys = 17 MiB, NumGC = 374, Goroutines = 160, Counter = 90000, Pipeline = 6 took 706ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 696 MiB, Sys = 17 MiB, NumGC = 379, Goroutines = 148, Counter = 90000, Pipeline = 7 took 715ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 724 MiB, Sys = 17 MiB, NumGC = 394, Goroutines = 158, Counter = 100000, Pipeline = 5 took 742ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 729 MiB, Sys = 17 MiB, NumGC = 396, Goroutines = 149, Counter = 100000, Pipeline = 3 took 747ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 733 MiB, Sys = 17 MiB, NumGC = 398, Goroutines = 153, Counter = 100000, Pipeline = 8 took 751ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 736 MiB, Sys = 17 MiB, NumGC = 400, Goroutines = 163, Counter = 100000, Pipeline = 4 took 754ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 743 MiB, Sys = 17 MiB, NumGC = 404, Goroutines = 156, Counter = 100000, Pipeline = 2 took 761ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 757 MiB, Sys = 17 MiB, NumGC = 412, Goroutines = 149, Counter = 110000, Pipeline = 1 took 775ms
-Memory Stats: Alloc = 4 MiB, TotalAlloc = 762 MiB, Sys = 17 MiB, NumGC = 414, Goroutines = 163, Counter = 100000, Pipeline = 6 took 778ms
-Memory Stats: Alloc = 4 MiB, TotalAlloc = 775 MiB, Sys = 17 MiB, NumGC = 420, Goroutines = 163, Counter = 100000, Pipeline = 7 took 792ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 798 MiB, Sys = 17 MiB, NumGC = 432, Goroutines = 149, Counter = 110000, Pipeline = 3 took 816ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 801 MiB, Sys = 17 MiB, NumGC = 434, Goroutines = 160, Counter = 110000, Pipeline = 8 took 818ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 801 MiB, Sys = 17 MiB, NumGC = 434, Goroutines = 162, Counter = 110000, Pipeline = 5 took 819ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 805 MiB, Sys = 17 MiB, NumGC = 436, Goroutines = 160, Counter = 110000, Pipeline = 4 took 823ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 812 MiB, Sys = 17 MiB, NumGC = 440, Goroutines = 160, Counter = 110000, Pipeline = 2 took 830ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 819 MiB, Sys = 17 MiB, NumGC = 443, Goroutines = 145, Counter = 120000, Pipeline = 1 took 837ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 834 MiB, Sys = 17 MiB, NumGC = 451, Goroutines = 162, Counter = 110000, Pipeline = 6 took 852ms
-Memory Stats: Alloc = 4 MiB, TotalAlloc = 846 MiB, Sys = 17 MiB, NumGC = 457, Goroutines = 153, Counter = 110000, Pipeline = 7 took 864ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 870 MiB, Sys = 17 MiB, NumGC = 471, Goroutines = 156, Counter = 120000, Pipeline = 3 took 888ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 871 MiB, Sys = 17 MiB, NumGC = 471, Goroutines = 162, Counter = 120000, Pipeline = 8 took 889ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 875 MiB, Sys = 17 MiB, NumGC = 473, Goroutines = 161, Counter = 120000, Pipeline = 5 took 893ms
-Memory Stats: Alloc = 4 MiB, TotalAlloc = 883 MiB, Sys = 17 MiB, NumGC = 477, Goroutines = 158, Counter = 120000, Pipeline = 2 took 901ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 893 MiB, Sys = 17 MiB, NumGC = 483, Goroutines = 156, Counter = 120000, Pipeline = 4 took 911ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 895 MiB, Sys = 17 MiB, NumGC = 484, Goroutines = 155, Counter = 130000, Pipeline = 1 took 913ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 914 MiB, Sys = 17 MiB, NumGC = 494, Goroutines = 154, Counter = 120000, Pipeline = 6 took 932ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 933 MiB, Sys = 17 MiB, NumGC = 504, Goroutines = 161, Counter = 130000, Pipeline = 3 took 951ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 937 MiB, Sys = 17 MiB, NumGC = 507, Goroutines = 155, Counter = 120000, Pipeline = 7 took 955ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 948 MiB, Sys = 17 MiB, NumGC = 512, Goroutines = 154, Counter = 130000, Pipeline = 8 took 966ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 950 MiB, Sys = 17 MiB, NumGC = 514, Goroutines = 162, Counter = 130000, Pipeline = 5 took 968ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 955 MiB, Sys = 17 MiB, NumGC = 516, Goroutines = 154, Counter = 130000, Pipeline = 2 took 973ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 958 MiB, Sys = 17 MiB, NumGC = 518, Goroutines = 150, Counter = 130000, Pipeline = 4 took 977ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 960 MiB, Sys = 17 MiB, NumGC = 519, Goroutines = 161, Counter = 140000, Pipeline = 1 took 978ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 977 MiB, Sys = 17 MiB, NumGC = 529, Goroutines = 137, Counter = 130000, Pipeline = 6 took 995ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 1015 MiB, Sys = 17 MiB, NumGC = 549, Goroutines = 162, Counter = 130000, Pipeline = 7 took 1034ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 1018 MiB, Sys = 17 MiB, NumGC = 551, Goroutines = 160, Counter = 140000, Pipeline = 5 took 1037ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 1018 MiB, Sys = 17 MiB, NumGC = 551, Goroutines = 161, Counter = 140000, Pipeline = 8 took 1037ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 1020 MiB, Sys = 17 MiB, NumGC = 552, Goroutines = 154, Counter = 140000, Pipeline = 2 took 1038ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 1024 MiB, Sys = 17 MiB, NumGC = 554, Goroutines = 160, Counter = 150000, Pipeline = 1 took 1043ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 1030 MiB, Sys = 17 MiB, NumGC = 557, Goroutines = 159, Counter = 140000, Pipeline = 3 took 1048ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 1035 MiB, Sys = 17 MiB, NumGC = 560, Goroutines = 146, Counter = 140000, Pipeline = 4 took 1053ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 1047 MiB, Sys = 17 MiB, NumGC = 567, Goroutines = 151, Counter = 140000, Pipeline = 6 took 1066ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 1089 MiB, Sys = 17 MiB, NumGC = 590, Goroutines = 140, Counter = 150000, Pipeline = 2 took 1107ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 1090 MiB, Sys = 17 MiB, NumGC = 590, Goroutines = 142, Counter = 160000, Pipeline = 1 took 1108ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 1090 MiB, Sys = 17 MiB, NumGC = 590, Goroutines = 163, Counter = 150000, Pipeline = 8 took 1108ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 1093 MiB, Sys = 17 MiB, NumGC = 592, Goroutines = 138, Counter = 140000, Pipeline = 7 took 1111ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 1107 MiB, Sys = 17 MiB, NumGC = 599, Goroutines = 162, Counter = 150000, Pipeline = 5 took 1126ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 1107 MiB, Sys = 17 MiB, NumGC = 599, Goroutines = 160, Counter = 150000, Pipeline = 3 took 1127ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 1109 MiB, Sys = 17 MiB, NumGC = 600, Goroutines = 158, Counter = 150000, Pipeline = 4 took 1129ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 1114 MiB, Sys = 17 MiB, NumGC = 603, Goroutines = 162, Counter = 150000, Pipeline = 6 took 1135ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 1158 MiB, Sys = 17 MiB, NumGC = 627, Goroutines = 157, Counter = 160000, Pipeline = 8 took 1183ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 1164 MiB, Sys = 17 MiB, NumGC = 630, Goroutines = 156, Counter = 160000, Pipeline = 2 took 1190ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 1171 MiB, Sys = 17 MiB, NumGC = 633, Goroutines = 159, Counter = 160000, Pipeline = 3 took 1198ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 1171 MiB, Sys = 17 MiB, NumGC = 633, Goroutines = 160, Counter = 160000, Pipeline = 5 took 1198ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 1176 MiB, Sys = 17 MiB, NumGC = 636, Goroutines = 161, Counter = 170000, Pipeline = 1 took 1204ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 1176 MiB, Sys = 17 MiB, NumGC = 636, Goroutines = 154, Counter = 150000, Pipeline = 7 took 1204ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 1178 MiB, Sys = 17 MiB, NumGC = 637, Goroutines = 152, Counter = 160000, Pipeline = 4 took 1207ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 1194 MiB, Sys = 17 MiB, NumGC = 645, Goroutines = 153, Counter = 160000, Pipeline = 6 took 1226ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 1230 MiB, Sys = 17 MiB, NumGC = 664, Goroutines = 160, Counter = 170000, Pipeline = 8 took 1261ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 1234 MiB, Sys = 17 MiB, NumGC = 667, Goroutines = 159, Counter = 170000, Pipeline = 3 took 1265ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 1240 MiB, Sys = 17 MiB, NumGC = 670, Goroutines = 146, Counter = 180000, Pipeline = 1 took 1271ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 1246 MiB, Sys = 17 MiB, NumGC = 673, Goroutines = 163, Counter = 170000, Pipeline = 5 took 1276ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 1250 MiB, Sys = 17 MiB, NumGC = 675, Goroutines = 160, Counter = 170000, Pipeline = 2 took 1280ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 1251 MiB, Sys = 17 MiB, NumGC = 676, Goroutines = 160, Counter = 160000, Pipeline = 7 took 1282ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 1264 MiB, Sys = 17 MiB, NumGC = 683, Goroutines = 148, Counter = 170000, Pipeline = 6 took 1294ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 1265 MiB, Sys = 17 MiB, NumGC = 684, Goroutines = 153, Counter = 170000, Pipeline = 4 took 1295ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 1299 MiB, Sys = 17 MiB, NumGC = 702, Goroutines = 161, Counter = 180000, Pipeline = 3 took 1329ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 1312 MiB, Sys = 17 MiB, NumGC = 710, Goroutines = 162, Counter = 180000, Pipeline = 2 took 1343ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 1315 MiB, Sys = 17 MiB, NumGC = 711, Goroutines = 159, Counter = 180000, Pipeline = 5 took 1346ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 1316 MiB, Sys = 17 MiB, NumGC = 712, Goroutines = 163, Counter = 190000, Pipeline = 1 took 1347ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 1318 MiB, Sys = 17 MiB, NumGC = 713, Goroutines = 156, Counter = 180000, Pipeline = 8 took 1349ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 1322 MiB, Sys = 17 MiB, NumGC = 715, Goroutines = 140, Counter = 170000, Pipeline = 7 took 1353ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 1336 MiB, Sys = 17 MiB, NumGC = 722, Goroutines = 160, Counter = 180000, Pipeline = 6 took 1367ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 1342 MiB, Sys = 17 MiB, NumGC = 726, Goroutines = 149, Counter = 180000, Pipeline = 4 took 1373ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 1376 MiB, Sys = 17 MiB, NumGC = 744, Goroutines = 160, Counter = 190000, Pipeline = 3 took 1406ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 1383 MiB, Sys = 17 MiB, NumGC = 748, Goroutines = 159, Counter = 190000, Pipeline = 5 took 1414ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 1391 MiB, Sys = 17 MiB, NumGC = 752, Goroutines = 147, Counter = 190000, Pipeline = 2 took 1421ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 1394 MiB, Sys = 17 MiB, NumGC = 754, Goroutines = 137, Counter = 190000, Pipeline = 8 took 1425ms
-Memory Stats: Alloc = 1 MiB, TotalAlloc = 1397 MiB, Sys = 17 MiB, NumGC = 756, Goroutines = 130, Counter = 200000, Pipeline = 1 took 1428ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 1403 MiB, Sys = 17 MiB, NumGC = 758, Goroutines = 145, Counter = 190000, Pipeline = 4 took 1433ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 1403 MiB, Sys = 17 MiB, NumGC = 759, Goroutines = 144, Counter = 180000, Pipeline = 7 took 1433ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 1407 MiB, Sys = 17 MiB, NumGC = 761, Goroutines = 118, Counter = 190000, Pipeline = 6 took 1437ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 1438 MiB, Sys = 17 MiB, NumGC = 777, Goroutines = 124, Counter = 200000, Pipeline = 3 took 1468ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 1445 MiB, Sys = 17 MiB, NumGC = 781, Goroutines = 109, Counter = 200000, Pipeline = 5 took 1475ms
-Memory Stats: Alloc = 1 MiB, TotalAlloc = 1452 MiB, Sys = 17 MiB, NumGC = 785, Goroutines = 88, Counter = 200000, Pipeline = 2 took 1483ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 1453 MiB, Sys = 17 MiB, NumGC = 785, Goroutines = 75, Counter = 200000, Pipeline = 8 took 1484ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 1457 MiB, Sys = 17 MiB, NumGC = 787, Goroutines = 66, Counter = 190000, Pipeline = 7 took 1487ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 1457 MiB, Sys = 17 MiB, NumGC = 787, Goroutines = 49, Counter = 200000, Pipeline = 4 took 1488ms
-Memory Stats: Alloc = 3 MiB, TotalAlloc = 1458 MiB, Sys = 17 MiB, NumGC = 788, Goroutines = 21, Counter = 200000, Pipeline = 6 took 1489ms
-Memory Stats: Alloc = 2 MiB, TotalAlloc = 1466 MiB, Sys = 17 MiB, NumGC = 792, Goroutines = 19, Counter = 200000, Pipeline = 7 took 1499ms
-Pipeline 4 completed: 200000 items in 3499 ms. Last Output: {InitialInput:{Id:4e3e28b3-1998-4dc4-8c43-e45a85042179 Value:220243.90000075745 InputTime:2025-07-04 20:22:39.672464 +0000 UTC} OutputValue:352.3902400012119 OutputTime:2025-07-04 20:22:39.675289 +0000 UTC Duration:2825000 Err:<nil>}
-Pipeline 5 completed: 200000 items in 3499 ms. Last Output: {InitialInput:{Id:4cacf581-2536-432a-9996-6f38146eb311 Value:219290.1000007524 InputTime:2025-07-04 20:22:39.647152 +0000 UTC} OutputValue:350.86416000120386 OutputTime:2025-07-04 20:22:39.662902 +0000 UTC Duration:15750000 Err:<nil>}
-Pipeline 8 completed: 200000 items in 3499 ms. Last Output: {InitialInput:{Id:05f82817-bfb2-4fc8-aae3-2a6f93dbda38 Value:219752.90000075483 InputTime:2025-07-04 20:22:39.663476 +0000 UTC} OutputValue:351.6046400012077 OutputTime:2025-07-04 20:22:39.671283 +0000 UTC Duration:7807000 Err:<nil>}
-Pipeline 7 completed: 200000 items in 3499 ms. Last Output: {InitialInput:{Id:f7c99deb-3267-4055-a245-2653150db3bb Value:220580.2000007592 InputTime:2025-07-04 20:22:39.68522 +0000 UTC} OutputValue:352.92832000121473 OutputTime:2025-07-04 20:22:39.686146 +0000 UTC Duration:926000 Err:<nil>}
-Pipeline 6 completed: 200000 items in 3499 ms. Last Output: {InitialInput:{Id:492bb43f-b817-4dfc-a11c-626798c6d1fd Value:220481.3000007587 InputTime:2025-07-04 20:22:39.672992 +0000 UTC} OutputValue:352.77008000121396 OutputTime:2025-07-04 20:22:39.675986 +0000 UTC Duration:2994000 Err:<nil>}
-Pipeline 2 completed: 200000 items in 3499 ms. Last Output: {InitialInput:{Id:06d55308-0405-424a-a0a7-24905ec17543 Value:219865.70000075546 InputTime:2025-07-04 20:22:39.663463 +0000 UTC} OutputValue:351.7851200012087 OutputTime:2025-07-04 20:22:39.669996 +0000 UTC Duration:6533000 Err:<nil>}
-Pipeline 3 completed: 200000 items in 3499 ms. Last Output: {InitialInput:{Id:3bd4ebbb-98e8-4de0-a903-21daf1ff3f73 Value:220131.80000075686 InputTime:2025-07-04 20:22:39.645615 +0000 UTC} OutputValue:352.21088000121097 OutputTime:2025-07-04 20:22:39.655804 +0000 UTC Duration:10189000 Err:<nil>}
-Pipeline 1 completed: 200000 items in 3499 ms. Last Output: {InitialInput:{Id:5d1dc371-f4e8-4443-8d8f-0450908c9195 Value:219777.80000075497 InputTime:2025-07-04 20:22:39.598683 +0000 UTC} OutputValue:351.6444800012079 OutputTime:2025-07-04 20:22:39.615217 +0000 UTC Duration:16534000 Err:<nil>}
-All pipelines completed at 2025-07-04T20:22:41Z
-Total elapsed time: 3499 ms
-```
-
-Stress Test - 200,000,000 inputs for each pipeline
+# Stress Test - 200,000,000 inputs for each pipeline
 ```
 FastGoLine Test Log: max_workers=16, CPUs=8, pipelines=10
 Starting stress test at 2025-07-04T20:26:24Z
@@ -390,4 +214,180 @@ Pipeline 10 completed: 2000000 items in 19857 ms. Last Output: {InitialInput:{Id
 Pipeline 9 completed: 2000000 items in 19857 ms. Last Output: {InitialInput:{Id:8e569b55-cdb7-4345-8d26-902c6bbf79c5 Value:2.200738400081882e+06 InputTime:2025-07-04 20:26:41.923204 +0000 UTC} OutputValue:3521.1814401310107 OutputTime:2025-07-04 20:26:41.931247 +0000 UTC Duration:8043000 Err:<nil>}
 All pipelines completed at 2025-07-04T20:26:44Z
 Total elapsed time: 19857 ms
+```
+
+# Stress Test - 200,000 inputs for each pipeline
+```
+FastGoLine Test Log: max_workers=16, CPUs=8, pipelines=8
+Starting stress test at 2025-07-04T20:22:38Z
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 67 MiB, Sys = 17 MiB, NumGC = 34, Goroutines = 161, Counter = 10000, Pipeline = 1 took 79ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 68 MiB, Sys = 17 MiB, NumGC = 35, Goroutines = 162, Counter = 10000, Pipeline = 6 took 80ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 69 MiB, Sys = 17 MiB, NumGC = 36, Goroutines = 163, Counter = 10000, Pipeline = 2 took 81ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 71 MiB, Sys = 17 MiB, NumGC = 36, Goroutines = 159, Counter = 10000, Pipeline = 4 took 83ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 71 MiB, Sys = 17 MiB, NumGC = 37, Goroutines = 156, Counter = 10000, Pipeline = 8 took 83ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 72 MiB, Sys = 17 MiB, NumGC = 37, Goroutines = 159, Counter = 10000, Pipeline = 7 took 84ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 79 MiB, Sys = 17 MiB, NumGC = 40, Goroutines = 162, Counter = 10000, Pipeline = 3 took 91ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 100 MiB, Sys = 17 MiB, NumGC = 53, Goroutines = 143, Counter = 10000, Pipeline = 5 took 115ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 134 MiB, Sys = 17 MiB, NumGC = 70, Goroutines = 158, Counter = 20000, Pipeline = 1 took 148ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 141 MiB, Sys = 17 MiB, NumGC = 74, Goroutines = 159, Counter = 20000, Pipeline = 6 took 154ms
+Memory Stats: Alloc = 1 MiB, TotalAlloc = 143 MiB, Sys = 17 MiB, NumGC = 76, Goroutines = 153, Counter = 20000, Pipeline = 7 took 157ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 143 MiB, Sys = 17 MiB, NumGC = 76, Goroutines = 154, Counter = 20000, Pipeline = 2 took 157ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 147 MiB, Sys = 17 MiB, NumGC = 78, Goroutines = 145, Counter = 20000, Pipeline = 8 took 161ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 150 MiB, Sys = 17 MiB, NumGC = 79, Goroutines = 161, Counter = 20000, Pipeline = 4 took 164ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 159 MiB, Sys = 17 MiB, NumGC = 85, Goroutines = 160, Counter = 20000, Pipeline = 3 took 174ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 168 MiB, Sys = 17 MiB, NumGC = 90, Goroutines = 158, Counter = 20000, Pipeline = 5 took 182ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 207 MiB, Sys = 17 MiB, NumGC = 111, Goroutines = 139, Counter = 30000, Pipeline = 6 took 221ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 207 MiB, Sys = 17 MiB, NumGC = 111, Goroutines = 138, Counter = 30000, Pipeline = 2 took 221ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 212 MiB, Sys = 17 MiB, NumGC = 114, Goroutines = 149, Counter = 30000, Pipeline = 1 took 226ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 212 MiB, Sys = 17 MiB, NumGC = 114, Goroutines = 155, Counter = 30000, Pipeline = 4 took 226ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 230 MiB, Sys = 17 MiB, NumGC = 124, Goroutines = 159, Counter = 30000, Pipeline = 3 took 244ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 231 MiB, Sys = 17 MiB, NumGC = 125, Goroutines = 155, Counter = 30000, Pipeline = 5 took 245ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 233 MiB, Sys = 17 MiB, NumGC = 126, Goroutines = 161, Counter = 30000, Pipeline = 7 took 247ms
+Memory Stats: Alloc = 1 MiB, TotalAlloc = 237 MiB, Sys = 17 MiB, NumGC = 128, Goroutines = 160, Counter = 30000, Pipeline = 8 took 251ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 274 MiB, Sys = 17 MiB, NumGC = 148, Goroutines = 161, Counter = 40000, Pipeline = 1 took 288ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 280 MiB, Sys = 17 MiB, NumGC = 152, Goroutines = 165, Counter = 40000, Pipeline = 2 took 294ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 280 MiB, Sys = 17 MiB, NumGC = 152, Goroutines = 161, Counter = 40000, Pipeline = 4 took 294ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 290 MiB, Sys = 17 MiB, NumGC = 158, Goroutines = 152, Counter = 40000, Pipeline = 5 took 305ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 298 MiB, Sys = 17 MiB, NumGC = 163, Goroutines = 143, Counter = 40000, Pipeline = 7 took 313ms
+Memory Stats: Alloc = 1 MiB, TotalAlloc = 305 MiB, Sys = 17 MiB, NumGC = 167, Goroutines = 154, Counter = 40000, Pipeline = 6 took 320ms
+Memory Stats: Alloc = 5 MiB, TotalAlloc = 316 MiB, Sys = 17 MiB, NumGC = 171, Goroutines = 152, Counter = 40000, Pipeline = 8 took 331ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 316 MiB, Sys = 17 MiB, NumGC = 172, Goroutines = 162, Counter = 40000, Pipeline = 3 took 332ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 338 MiB, Sys = 17 MiB, NumGC = 184, Goroutines = 162, Counter = 50000, Pipeline = 1 took 353ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 353 MiB, Sys = 17 MiB, NumGC = 192, Goroutines = 161, Counter = 50000, Pipeline = 4 took 368ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 362 MiB, Sys = 17 MiB, NumGC = 197, Goroutines = 142, Counter = 50000, Pipeline = 5 took 377ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 365 MiB, Sys = 17 MiB, NumGC = 199, Goroutines = 148, Counter = 50000, Pipeline = 2 took 381ms
+Memory Stats: Alloc = 1 MiB, TotalAlloc = 368 MiB, Sys = 17 MiB, NumGC = 200, Goroutines = 140, Counter = 50000, Pipeline = 7 took 382ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 374 MiB, Sys = 17 MiB, NumGC = 203, Goroutines = 149, Counter = 50000, Pipeline = 6 took 389ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 381 MiB, Sys = 17 MiB, NumGC = 207, Goroutines = 152, Counter = 50000, Pipeline = 3 took 396ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 392 MiB, Sys = 17 MiB, NumGC = 213, Goroutines = 147, Counter = 50000, Pipeline = 8 took 407ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 404 MiB, Sys = 17 MiB, NumGC = 219, Goroutines = 161, Counter = 60000, Pipeline = 1 took 419ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 431 MiB, Sys = 17 MiB, NumGC = 236, Goroutines = 158, Counter = 60000, Pipeline = 4 took 447ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 436 MiB, Sys = 17 MiB, NumGC = 238, Goroutines = 155, Counter = 60000, Pipeline = 5 took 451ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 439 MiB, Sys = 17 MiB, NumGC = 240, Goroutines = 146, Counter = 60000, Pipeline = 2 took 454ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 446 MiB, Sys = 17 MiB, NumGC = 244, Goroutines = 146, Counter = 60000, Pipeline = 7 took 462ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 454 MiB, Sys = 17 MiB, NumGC = 249, Goroutines = 161, Counter = 60000, Pipeline = 3 took 470ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 460 MiB, Sys = 17 MiB, NumGC = 252, Goroutines = 163, Counter = 60000, Pipeline = 6 took 475ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 466 MiB, Sys = 17 MiB, NumGC = 255, Goroutines = 157, Counter = 60000, Pipeline = 8 took 481ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 472 MiB, Sys = 17 MiB, NumGC = 258, Goroutines = 163, Counter = 70000, Pipeline = 1 took 487ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 502 MiB, Sys = 17 MiB, NumGC = 274, Goroutines = 147, Counter = 70000, Pipeline = 5 took 516ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 513 MiB, Sys = 17 MiB, NumGC = 280, Goroutines = 162, Counter = 70000, Pipeline = 2 took 528ms
+Memory Stats: Alloc = 4 MiB, TotalAlloc = 514 MiB, Sys = 17 MiB, NumGC = 280, Goroutines = 149, Counter = 70000, Pipeline = 4 took 529ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 519 MiB, Sys = 17 MiB, NumGC = 284, Goroutines = 150, Counter = 70000, Pipeline = 3 took 534ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 524 MiB, Sys = 17 MiB, NumGC = 286, Goroutines = 160, Counter = 70000, Pipeline = 7 took 538ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 536 MiB, Sys = 17 MiB, NumGC = 292, Goroutines = 158, Counter = 70000, Pipeline = 8 took 551ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 538 MiB, Sys = 17 MiB, NumGC = 293, Goroutines = 162, Counter = 70000, Pipeline = 6 took 553ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 544 MiB, Sys = 17 MiB, NumGC = 297, Goroutines = 154, Counter = 80000, Pipeline = 1 took 559ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 573 MiB, Sys = 17 MiB, NumGC = 312, Goroutines = 151, Counter = 80000, Pipeline = 5 took 588ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 583 MiB, Sys = 17 MiB, NumGC = 318, Goroutines = 159, Counter = 80000, Pipeline = 2 took 599ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 596 MiB, Sys = 17 MiB, NumGC = 326, Goroutines = 151, Counter = 80000, Pipeline = 4 took 615ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 598 MiB, Sys = 17 MiB, NumGC = 327, Goroutines = 158, Counter = 80000, Pipeline = 8 took 616ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 599 MiB, Sys = 17 MiB, NumGC = 327, Goroutines = 154, Counter = 80000, Pipeline = 3 took 618ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 608 MiB, Sys = 17 MiB, NumGC = 332, Goroutines = 152, Counter = 80000, Pipeline = 7 took 624ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 608 MiB, Sys = 17 MiB, NumGC = 332, Goroutines = 159, Counter = 90000, Pipeline = 1 took 627ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 610 MiB, Sys = 17 MiB, NumGC = 333, Goroutines = 160, Counter = 80000, Pipeline = 6 took 629ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 645 MiB, Sys = 17 MiB, NumGC = 350, Goroutines = 161, Counter = 90000, Pipeline = 5 took 663ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 649 MiB, Sys = 17 MiB, NumGC = 353, Goroutines = 163, Counter = 90000, Pipeline = 2 took 667ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 661 MiB, Sys = 17 MiB, NumGC = 359, Goroutines = 165, Counter = 90000, Pipeline = 3 took 679ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 665 MiB, Sys = 17 MiB, NumGC = 361, Goroutines = 161, Counter = 90000, Pipeline = 8 took 683ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 671 MiB, Sys = 17 MiB, NumGC = 365, Goroutines = 162, Counter = 90000, Pipeline = 4 took 689ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 684 MiB, Sys = 17 MiB, NumGC = 372, Goroutines = 161, Counter = 100000, Pipeline = 1 took 702ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 688 MiB, Sys = 17 MiB, NumGC = 374, Goroutines = 160, Counter = 90000, Pipeline = 6 took 706ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 696 MiB, Sys = 17 MiB, NumGC = 379, Goroutines = 148, Counter = 90000, Pipeline = 7 took 715ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 724 MiB, Sys = 17 MiB, NumGC = 394, Goroutines = 158, Counter = 100000, Pipeline = 5 took 742ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 729 MiB, Sys = 17 MiB, NumGC = 396, Goroutines = 149, Counter = 100000, Pipeline = 3 took 747ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 733 MiB, Sys = 17 MiB, NumGC = 398, Goroutines = 153, Counter = 100000, Pipeline = 8 took 751ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 736 MiB, Sys = 17 MiB, NumGC = 400, Goroutines = 163, Counter = 100000, Pipeline = 4 took 754ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 743 MiB, Sys = 17 MiB, NumGC = 404, Goroutines = 156, Counter = 100000, Pipeline = 2 took 761ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 757 MiB, Sys = 17 MiB, NumGC = 412, Goroutines = 149, Counter = 110000, Pipeline = 1 took 775ms
+Memory Stats: Alloc = 4 MiB, TotalAlloc = 762 MiB, Sys = 17 MiB, NumGC = 414, Goroutines = 163, Counter = 100000, Pipeline = 6 took 778ms
+Memory Stats: Alloc = 4 MiB, TotalAlloc = 775 MiB, Sys = 17 MiB, NumGC = 420, Goroutines = 163, Counter = 100000, Pipeline = 7 took 792ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 798 MiB, Sys = 17 MiB, NumGC = 432, Goroutines = 149, Counter = 110000, Pipeline = 3 took 816ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 801 MiB, Sys = 17 MiB, NumGC = 434, Goroutines = 160, Counter = 110000, Pipeline = 8 took 818ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 801 MiB, Sys = 17 MiB, NumGC = 434, Goroutines = 162, Counter = 110000, Pipeline = 5 took 819ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 805 MiB, Sys = 17 MiB, NumGC = 436, Goroutines = 160, Counter = 110000, Pipeline = 4 took 823ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 812 MiB, Sys = 17 MiB, NumGC = 440, Goroutines = 160, Counter = 110000, Pipeline = 2 took 830ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 819 MiB, Sys = 17 MiB, NumGC = 443, Goroutines = 145, Counter = 120000, Pipeline = 1 took 837ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 834 MiB, Sys = 17 MiB, NumGC = 451, Goroutines = 162, Counter = 110000, Pipeline = 6 took 852ms
+Memory Stats: Alloc = 4 MiB, TotalAlloc = 846 MiB, Sys = 17 MiB, NumGC = 457, Goroutines = 153, Counter = 110000, Pipeline = 7 took 864ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 870 MiB, Sys = 17 MiB, NumGC = 471, Goroutines = 156, Counter = 120000, Pipeline = 3 took 888ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 871 MiB, Sys = 17 MiB, NumGC = 471, Goroutines = 162, Counter = 120000, Pipeline = 8 took 889ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 875 MiB, Sys = 17 MiB, NumGC = 473, Goroutines = 161, Counter = 120000, Pipeline = 5 took 893ms
+Memory Stats: Alloc = 4 MiB, TotalAlloc = 883 MiB, Sys = 17 MiB, NumGC = 477, Goroutines = 158, Counter = 120000, Pipeline = 2 took 901ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 893 MiB, Sys = 17 MiB, NumGC = 483, Goroutines = 156, Counter = 120000, Pipeline = 4 took 911ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 895 MiB, Sys = 17 MiB, NumGC = 484, Goroutines = 155, Counter = 130000, Pipeline = 1 took 913ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 914 MiB, Sys = 17 MiB, NumGC = 494, Goroutines = 154, Counter = 120000, Pipeline = 6 took 932ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 933 MiB, Sys = 17 MiB, NumGC = 504, Goroutines = 161, Counter = 130000, Pipeline = 3 took 951ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 937 MiB, Sys = 17 MiB, NumGC = 507, Goroutines = 155, Counter = 120000, Pipeline = 7 took 955ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 948 MiB, Sys = 17 MiB, NumGC = 512, Goroutines = 154, Counter = 130000, Pipeline = 8 took 966ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 950 MiB, Sys = 17 MiB, NumGC = 514, Goroutines = 162, Counter = 130000, Pipeline = 5 took 968ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 955 MiB, Sys = 17 MiB, NumGC = 516, Goroutines = 154, Counter = 130000, Pipeline = 2 took 973ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 958 MiB, Sys = 17 MiB, NumGC = 518, Goroutines = 150, Counter = 130000, Pipeline = 4 took 977ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 960 MiB, Sys = 17 MiB, NumGC = 519, Goroutines = 161, Counter = 140000, Pipeline = 1 took 978ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 977 MiB, Sys = 17 MiB, NumGC = 529, Goroutines = 137, Counter = 130000, Pipeline = 6 took 995ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 1015 MiB, Sys = 17 MiB, NumGC = 549, Goroutines = 162, Counter = 130000, Pipeline = 7 took 1034ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 1018 MiB, Sys = 17 MiB, NumGC = 551, Goroutines = 160, Counter = 140000, Pipeline = 5 took 1037ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 1018 MiB, Sys = 17 MiB, NumGC = 551, Goroutines = 161, Counter = 140000, Pipeline = 8 took 1037ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 1020 MiB, Sys = 17 MiB, NumGC = 552, Goroutines = 154, Counter = 140000, Pipeline = 2 took 1038ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 1024 MiB, Sys = 17 MiB, NumGC = 554, Goroutines = 160, Counter = 150000, Pipeline = 1 took 1043ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 1030 MiB, Sys = 17 MiB, NumGC = 557, Goroutines = 159, Counter = 140000, Pipeline = 3 took 1048ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 1035 MiB, Sys = 17 MiB, NumGC = 560, Goroutines = 146, Counter = 140000, Pipeline = 4 took 1053ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 1047 MiB, Sys = 17 MiB, NumGC = 567, Goroutines = 151, Counter = 140000, Pipeline = 6 took 1066ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 1089 MiB, Sys = 17 MiB, NumGC = 590, Goroutines = 140, Counter = 150000, Pipeline = 2 took 1107ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 1090 MiB, Sys = 17 MiB, NumGC = 590, Goroutines = 142, Counter = 160000, Pipeline = 1 took 1108ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 1090 MiB, Sys = 17 MiB, NumGC = 590, Goroutines = 163, Counter = 150000, Pipeline = 8 took 1108ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 1093 MiB, Sys = 17 MiB, NumGC = 592, Goroutines = 138, Counter = 140000, Pipeline = 7 took 1111ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 1107 MiB, Sys = 17 MiB, NumGC = 599, Goroutines = 162, Counter = 150000, Pipeline = 5 took 1126ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 1107 MiB, Sys = 17 MiB, NumGC = 599, Goroutines = 160, Counter = 150000, Pipeline = 3 took 1127ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 1109 MiB, Sys = 17 MiB, NumGC = 600, Goroutines = 158, Counter = 150000, Pipeline = 4 took 1129ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 1114 MiB, Sys = 17 MiB, NumGC = 603, Goroutines = 162, Counter = 150000, Pipeline = 6 took 1135ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 1158 MiB, Sys = 17 MiB, NumGC = 627, Goroutines = 157, Counter = 160000, Pipeline = 8 took 1183ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 1164 MiB, Sys = 17 MiB, NumGC = 630, Goroutines = 156, Counter = 160000, Pipeline = 2 took 1190ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 1171 MiB, Sys = 17 MiB, NumGC = 633, Goroutines = 159, Counter = 160000, Pipeline = 3 took 1198ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 1171 MiB, Sys = 17 MiB, NumGC = 633, Goroutines = 160, Counter = 160000, Pipeline = 5 took 1198ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 1176 MiB, Sys = 17 MiB, NumGC = 636, Goroutines = 161, Counter = 170000, Pipeline = 1 took 1204ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 1176 MiB, Sys = 17 MiB, NumGC = 636, Goroutines = 154, Counter = 150000, Pipeline = 7 took 1204ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 1178 MiB, Sys = 17 MiB, NumGC = 637, Goroutines = 152, Counter = 160000, Pipeline = 4 took 1207ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 1194 MiB, Sys = 17 MiB, NumGC = 645, Goroutines = 153, Counter = 160000, Pipeline = 6 took 1226ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 1230 MiB, Sys = 17 MiB, NumGC = 664, Goroutines = 160, Counter = 170000, Pipeline = 8 took 1261ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 1234 MiB, Sys = 17 MiB, NumGC = 667, Goroutines = 159, Counter = 170000, Pipeline = 3 took 1265ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 1240 MiB, Sys = 17 MiB, NumGC = 670, Goroutines = 146, Counter = 180000, Pipeline = 1 took 1271ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 1246 MiB, Sys = 17 MiB, NumGC = 673, Goroutines = 163, Counter = 170000, Pipeline = 5 took 1276ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 1250 MiB, Sys = 17 MiB, NumGC = 675, Goroutines = 160, Counter = 170000, Pipeline = 2 took 1280ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 1251 MiB, Sys = 17 MiB, NumGC = 676, Goroutines = 160, Counter = 160000, Pipeline = 7 took 1282ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 1264 MiB, Sys = 17 MiB, NumGC = 683, Goroutines = 148, Counter = 170000, Pipeline = 6 took 1294ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 1265 MiB, Sys = 17 MiB, NumGC = 684, Goroutines = 153, Counter = 170000, Pipeline = 4 took 1295ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 1299 MiB, Sys = 17 MiB, NumGC = 702, Goroutines = 161, Counter = 180000, Pipeline = 3 took 1329ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 1312 MiB, Sys = 17 MiB, NumGC = 710, Goroutines = 162, Counter = 180000, Pipeline = 2 took 1343ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 1315 MiB, Sys = 17 MiB, NumGC = 711, Goroutines = 159, Counter = 180000, Pipeline = 5 took 1346ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 1316 MiB, Sys = 17 MiB, NumGC = 712, Goroutines = 163, Counter = 190000, Pipeline = 1 took 1347ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 1318 MiB, Sys = 17 MiB, NumGC = 713, Goroutines = 156, Counter = 180000, Pipeline = 8 took 1349ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 1322 MiB, Sys = 17 MiB, NumGC = 715, Goroutines = 140, Counter = 170000, Pipeline = 7 took 1353ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 1336 MiB, Sys = 17 MiB, NumGC = 722, Goroutines = 160, Counter = 180000, Pipeline = 6 took 1367ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 1342 MiB, Sys = 17 MiB, NumGC = 726, Goroutines = 149, Counter = 180000, Pipeline = 4 took 1373ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 1376 MiB, Sys = 17 MiB, NumGC = 744, Goroutines = 160, Counter = 190000, Pipeline = 3 took 1406ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 1383 MiB, Sys = 17 MiB, NumGC = 748, Goroutines = 159, Counter = 190000, Pipeline = 5 took 1414ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 1391 MiB, Sys = 17 MiB, NumGC = 752, Goroutines = 147, Counter = 190000, Pipeline = 2 took 1421ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 1394 MiB, Sys = 17 MiB, NumGC = 754, Goroutines = 137, Counter = 190000, Pipeline = 8 took 1425ms
+Memory Stats: Alloc = 1 MiB, TotalAlloc = 1397 MiB, Sys = 17 MiB, NumGC = 756, Goroutines = 130, Counter = 200000, Pipeline = 1 took 1428ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 1403 MiB, Sys = 17 MiB, NumGC = 758, Goroutines = 145, Counter = 190000, Pipeline = 4 took 1433ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 1403 MiB, Sys = 17 MiB, NumGC = 759, Goroutines = 144, Counter = 180000, Pipeline = 7 took 1433ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 1407 MiB, Sys = 17 MiB, NumGC = 761, Goroutines = 118, Counter = 190000, Pipeline = 6 took 1437ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 1438 MiB, Sys = 17 MiB, NumGC = 777, Goroutines = 124, Counter = 200000, Pipeline = 3 took 1468ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 1445 MiB, Sys = 17 MiB, NumGC = 781, Goroutines = 109, Counter = 200000, Pipeline = 5 took 1475ms
+Memory Stats: Alloc = 1 MiB, TotalAlloc = 1452 MiB, Sys = 17 MiB, NumGC = 785, Goroutines = 88, Counter = 200000, Pipeline = 2 took 1483ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 1453 MiB, Sys = 17 MiB, NumGC = 785, Goroutines = 75, Counter = 200000, Pipeline = 8 took 1484ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 1457 MiB, Sys = 17 MiB, NumGC = 787, Goroutines = 66, Counter = 190000, Pipeline = 7 took 1487ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 1457 MiB, Sys = 17 MiB, NumGC = 787, Goroutines = 49, Counter = 200000, Pipeline = 4 took 1488ms
+Memory Stats: Alloc = 3 MiB, TotalAlloc = 1458 MiB, Sys = 17 MiB, NumGC = 788, Goroutines = 21, Counter = 200000, Pipeline = 6 took 1489ms
+Memory Stats: Alloc = 2 MiB, TotalAlloc = 1466 MiB, Sys = 17 MiB, NumGC = 792, Goroutines = 19, Counter = 200000, Pipeline = 7 took 1499ms
+Pipeline 4 completed: 200000 items in 3499 ms. Last Output: {InitialInput:{Id:4e3e28b3-1998-4dc4-8c43-e45a85042179 Value:220243.90000075745 InputTime:2025-07-04 20:22:39.672464 +0000 UTC} OutputValue:352.3902400012119 OutputTime:2025-07-04 20:22:39.675289 +0000 UTC Duration:2825000 Err:<nil>}
+Pipeline 5 completed: 200000 items in 3499 ms. Last Output: {InitialInput:{Id:4cacf581-2536-432a-9996-6f38146eb311 Value:219290.1000007524 InputTime:2025-07-04 20:22:39.647152 +0000 UTC} OutputValue:350.86416000120386 OutputTime:2025-07-04 20:22:39.662902 +0000 UTC Duration:15750000 Err:<nil>}
+Pipeline 8 completed: 200000 items in 3499 ms. Last Output: {InitialInput:{Id:05f82817-bfb2-4fc8-aae3-2a6f93dbda38 Value:219752.90000075483 InputTime:2025-07-04 20:22:39.663476 +0000 UTC} OutputValue:351.6046400012077 OutputTime:2025-07-04 20:22:39.671283 +0000 UTC Duration:7807000 Err:<nil>}
+Pipeline 7 completed: 200000 items in 3499 ms. Last Output: {InitialInput:{Id:f7c99deb-3267-4055-a245-2653150db3bb Value:220580.2000007592 InputTime:2025-07-04 20:22:39.68522 +0000 UTC} OutputValue:352.92832000121473 OutputTime:2025-07-04 20:22:39.686146 +0000 UTC Duration:926000 Err:<nil>}
+Pipeline 6 completed: 200000 items in 3499 ms. Last Output: {InitialInput:{Id:492bb43f-b817-4dfc-a11c-626798c6d1fd Value:220481.3000007587 InputTime:2025-07-04 20:22:39.672992 +0000 UTC} OutputValue:352.77008000121396 OutputTime:2025-07-04 20:22:39.675986 +0000 UTC Duration:2994000 Err:<nil>}
+Pipeline 2 completed: 200000 items in 3499 ms. Last Output: {InitialInput:{Id:06d55308-0405-424a-a0a7-24905ec17543 Value:219865.70000075546 InputTime:2025-07-04 20:22:39.663463 +0000 UTC} OutputValue:351.7851200012087 OutputTime:2025-07-04 20:22:39.669996 +0000 UTC Duration:6533000 Err:<nil>}
+Pipeline 3 completed: 200000 items in 3499 ms. Last Output: {InitialInput:{Id:3bd4ebbb-98e8-4de0-a903-21daf1ff3f73 Value:220131.80000075686 InputTime:2025-07-04 20:22:39.645615 +0000 UTC} OutputValue:352.21088000121097 OutputTime:2025-07-04 20:22:39.655804 +0000 UTC Duration:10189000 Err:<nil>}
+Pipeline 1 completed: 200000 items in 3499 ms. Last Output: {InitialInput:{Id:5d1dc371-f4e8-4443-8d8f-0450908c9195 Value:219777.80000075497 InputTime:2025-07-04 20:22:39.598683 +0000 UTC} OutputValue:351.6444800012079 OutputTime:2025-07-04 20:22:39.615217 +0000 UTC Duration:16534000 Err:<nil>}
+All pipelines completed at 2025-07-04T20:22:41Z
+Total elapsed time: 3499 ms
 ```
