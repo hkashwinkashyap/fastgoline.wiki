@@ -1,4 +1,4 @@
-# Stress Test - 200,000,000 inputs for each pipeline
+# Stress Test - 2,000,000 inputs for each pipeline
 ```
 FastGoLine Test Log: max_workers=16, CPUs=8, pipelines=10
 Starting stress test at 2025-07-04T20:26:24Z
